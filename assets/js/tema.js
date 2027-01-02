@@ -1,0 +1,1 @@
+(function(){function pakai(){var t;try{t=localStorage.getItem('tema')}catch(e){}if(!t){var m=/tema=(light|dark)/.exec(window.name);t=m&&m[1]}document.documentElement.dataset.tema=t||'dark'}pakai();addEventListener('pageshow',pakai)})()
