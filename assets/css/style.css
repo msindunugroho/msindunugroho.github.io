@@ -1,5 +1,5 @@
 body{margin:0}a{color:var(--judul)}a:hover{color:var(--judul)}
-.kepala{position:sticky;top:0;z-index:20;background:var(--bg);box-shadow:0 4px 18px rgba(53,88,114,0.18)}
+.kepala{position:sticky;top:0;z-index:20;background:var(--bg);background:color-mix(in srgb,var(--bg) 62%,transparent);-webkit-backdrop-filter:blur(14px) saturate(1.5);backdrop-filter:blur(14px) saturate(1.5);border-bottom:1px solid rgba(122,170,206,.25);box-shadow:0 2px 10px rgba(53,88,114,0.07)}
 #kontak,section,article{scroll-margin-top:90px}
 .naik{transition:translate .25s ease,box-shadow .25s ease,filter .25s ease}
 .naik:hover{translate:0 -6px;box-shadow:0 18px 36px rgba(53,88,114,0.3)!important}
@@ -109,3 +109,20 @@ body{background:var(--bg)}
 .logo-app.excel{color:#217346}
 .logo-app.sheets{color:#0F9D58}
 .kasus-kepala .logo-app.excel svg,.kasus-kepala .logo-app.sheets svg{width:54px;height:54px}
+
+/* teknologi & rumus pada card project */
+.teknologi{display:flex;flex-wrap:wrap;gap:8px}
+.teknologi span{display:flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid #7AAACE;border-radius:999px;font-size:14px;font-weight:600}
+.teknologi svg{width:22px;height:22px;color:var(--judul)}
+:root:not([data-tema="dark"]) .logo-app:not(.excel):not(.sheets){color:#9CD5FF}
+.rumus{margin:0;font-size:14px}
+.rumus div{display:flex;flex-wrap:wrap;gap:4px 12px;padding:8px 0;border-top:1px solid rgba(122,170,206,.35)}
+.rumus dt{flex:0 0 140px;font-weight:700;color:var(--judul)}
+.rumus dd{flex:1 1 200px;margin:0}
+
+.teknologi .ikon-html{color:#E44D26}
+.teknologi .ikon-css{color:#1572B6}
+.teknologi .ikon-javascript{color:#C79500}
+[data-tema="dark"] .teknologi .ikon-html{color:#FF7A45}
+[data-tema="dark"] .teknologi .ikon-css{color:#4FB0F5}
+[data-tema="dark"] .teknologi .ikon-javascript{color:#F7DF1E}
